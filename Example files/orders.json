@@ -1,0 +1,1021 @@
+{
+    "orders": [
+        {
+            "id": 4290699133111,
+            "admin_graphql_api_id": "gid:\/\/shopify\/Order\/4290699133111",
+            "app_id": 580111,
+            "browser_ip": "80.62.116.188",
+            "buyer_accepts_marketing": false,
+            "cancel_reason": null,
+            "cancelled_at": null,
+            "cart_token": null,
+            "checkout_id": 24474470252727,
+            "checkout_token": "635e0780f4a73415629afe0f52aaa725",
+            "client_details": {
+                "accept_language": "da-DK,da;q=0.9",
+                "browser_height": 664,
+                "browser_ip": "80.62.116.188",
+                "browser_width": 390,
+                "session_hash": null,
+                "user_agent": "Mozilla\/5.0 (iPhone; CPU iPhone OS 15_1_1 like Mac OS X) AppleWebKit\/605.1.15 (KHTML, like Gecko) Version\/15.1 Mobile\/15E148 Safari\/604.1"
+            },
+            "closed_at": null,
+            "confirmed": true,
+            "contact_email": "name@mail.dk",
+            "created_at": "2021-12-19T13:41:11+01:00",
+            "currency": "DKK",
+            "current_subtotal_price": "992.45",
+            "current_subtotal_price_set": {
+                "shop_money": {
+                    "amount": "992.45",
+                    "currency_code": "DKK"
+                },
+                "presentment_money": {
+                    "amount": "992.45",
+                    "currency_code": "DKK"
+                }
+            },
+            "current_total_discounts": "0.00",
+            "current_total_discounts_set": {
+                "shop_money": {
+                    "amount": "0.00",
+                    "currency_code": "DKK"
+                },
+                "presentment_money": {
+                    "amount": "0.00",
+                    "currency_code": "DKK"
+                }
+            },
+            "current_total_duties_set": null,
+            "current_total_price": "1032.45",
+            "current_total_price_set": {
+                "shop_money": {
+                    "amount": "1032.45",
+                    "currency_code": "DKK"
+                },
+                "presentment_money": {
+                    "amount": "1032.45",
+                    "currency_code": "DKK"
+                }
+            },
+            "current_total_tax": "206.49",
+            "current_total_tax_set": {
+                "shop_money": {
+                    "amount": "206.49",
+                    "currency_code": "DKK"
+                },
+                "presentment_money": {
+                    "amount": "206.49",
+                    "currency_code": "DKK"
+                }
+            },
+            "customer_locale": "da",
+            "device_id": null,
+            "discount_codes": [],
+            "email": "name@mail.dk",
+            "financial_status": "authorized",
+            "fulfillment_status": null,
+            "gateway": "quickpay",
+            "landing_site": "\/collections\/boger?hdr_mnu",
+            "landing_site_ref": null,
+            "location_id": null,
+            "name": "#40938",
+            "note": null,
+            "note_attributes": [],
+            "number": 39938,
+            "order_number": 40938,
+            "order_status_url": "https:\/\/www.webshop.dk\/5796573\/orders\/e34fa36631d527a70a7434c56dd76928\/authenticate?key=73ba50e7d9632f1ab554441e510ed96e",
+            "original_total_duties_set": null,
+            "payment_gateway_names": [
+                "quickpay"
+            ],
+            "phone": null,
+            "presentment_currency": "DKK",
+            "processed_at": "2021-12-19T13:41:11+01:00",
+            "processing_method": "offsite",
+            "reference": null,
+            "referring_site": "https:\/\/www.webshop.dk\/",
+            "source_identifier": null,
+            "source_name": "web",
+            "source_url": null,
+            "subtotal_price": "992.45",
+            "subtotal_price_set": {
+                "shop_money": {
+                    "amount": "992.45",
+                    "currency_code": "DKK"
+                },
+                "presentment_money": {
+                    "amount": "992.45",
+                    "currency_code": "DKK"
+                }
+            },
+            "tags": "",
+            "tax_lines": [
+                {
+                    "price": "206.49",
+                    "rate": 0.25,
+                    "title": "DK Moms",
+                    "price_set": {
+                        "shop_money": {
+                            "amount": "206.49",
+                            "currency_code": "DKK"
+                        },
+                        "presentment_money": {
+                            "amount": "206.49",
+                            "currency_code": "DKK"
+                        }
+                    }
+                }
+            ],
+            "taxes_included": true,
+            "test": false,
+            "token": "e34fa36631d527a70a7434c56dd76928",
+            "total_discounts": "0.00",
+            "total_discounts_set": {
+                "shop_money": {
+                    "amount": "0.00",
+                    "currency_code": "DKK"
+                },
+                "presentment_money": {
+                    "amount": "0.00",
+                    "currency_code": "DKK"
+                }
+            },
+            "total_line_items_price": "992.45",
+            "total_line_items_price_set": {
+                "shop_money": {
+                    "amount": "992.45",
+                    "currency_code": "DKK"
+                },
+                "presentment_money": {
+                    "amount": "992.45",
+                    "currency_code": "DKK"
+                }
+            },
+            "total_outstanding": "0.00",
+            "total_price": "1032.45",
+            "total_price_set": {
+                "shop_money": {
+                    "amount": "1032.45",
+                    "currency_code": "DKK"
+                },
+                "presentment_money": {
+                    "amount": "1032.45",
+                    "currency_code": "DKK"
+                }
+            },
+            "total_price_usd": "156.00",
+            "total_shipping_price_set": {
+                "shop_money": {
+                    "amount": "40.00",
+                    "currency_code": "DKK"
+                },
+                "presentment_money": {
+                    "amount": "40.00",
+                    "currency_code": "DKK"
+                }
+            },
+            "total_tax": "206.49",
+            "total_tax_set": {
+                "shop_money": {
+                    "amount": "206.49",
+                    "currency_code": "DKK"
+                },
+                "presentment_money": {
+                    "amount": "206.49",
+                    "currency_code": "DKK"
+                }
+            },
+            "total_tip_received": "0.00",
+            "total_weight": 3036,
+            "updated_at": "2021-12-19T13:41:14+01:00",
+            "user_id": null,
+            "billing_address": {
+                "first_name": "First",
+                "address1": "SomeRoad 123   ",
+                "phone": "12 34 56 78",
+                "city": "Someware",
+                "zip": "1230",
+                "province": null,
+                "country": "Denmark",
+                "last_name": "Last",
+                "address2": null,
+                "company": "",
+                "latitude": 55.66901430000001,
+                "longitude": 12.5320968,
+                "name": "First Last",
+                "country_code": "DK",
+                "province_code": null
+            },
+            "customer": {
+                "id": 1166290485338,
+                "email": "name@mail.dk",
+                "accepts_marketing": false,
+                "created_at": "2019-03-23T17:32:28+01:00",
+                "updated_at": "2021-12-19T13:41:12+01:00",
+                "first_name": "First",
+                "last_name": "Last",
+                "orders_count": 8,
+                "state": "disabled",
+                "total_spent": "2725.00",
+                "last_order_id": 4290699133111,
+                "note": null,
+                "verified_email": true,
+                "multipass_identifier": null,
+                "tax_exempt": false,
+                "phone": null,
+                "tags": "",
+                "last_order_name": "#40938",
+                "currency": "DKK",
+                "accepts_marketing_updated_at": "2019-03-23T17:32:28+01:00",
+                "marketing_opt_in_level": null,
+                "tax_exemptions": [],
+                "admin_graphql_api_id": "gid:\/\/shopify\/Customer\/1166290485338",
+                "default_address": {
+                    "id": 6952148992183,
+                    "customer_id": 1166290485338,
+                    "first_name": "First",
+                    "last_name": "Last",
+                    "company": "",
+                    "address1": "SomeRoad 123",
+                    "address2": null,
+                    "city": "Someware",
+                    "province": null,
+                    "country": "Denmark",
+                    "zip": "1230",
+                    "phone": "12 34 56 78",
+                    "name": "First Last",
+                    "province_code": null,
+                    "country_code": "DK",
+                    "country_name": "Denmark",
+                    "default": true
+                }
+            },
+            "discount_applications": [],
+            "fulfillments": [],
+            "line_items": [
+                {
+                    "id": 11301222678711,
+                    "admin_graphql_api_id": "gid:\/\/shopify\/LineItem\/11301222678711",
+                    "fulfillable_quantity": 1,
+                    "fulfillment_service": "manual",
+                    "fulfillment_status": null,
+                    "gift_card": false,
+                    "grams": 500,
+                    "name": "Subscription",
+                    "origin_location": {
+                        "id": 2751085543607,
+                        "country_code": "DK",
+                        "province_code": "",
+                        "name": "Webshop",
+                        "address1": "Someroad 456",
+                        "address2": "",
+                        "city": "Someplace",
+                        "zip": "3210"
+                    },
+                    "price": "212.50",
+                    "price_set": {
+                        "shop_money": {
+                            "amount": "212.50",
+                            "currency_code": "DKK"
+                        },
+                        "presentment_money": {
+                            "amount": "212.50",
+                            "currency_code": "DKK"
+                        }
+                    },
+                    "product_exists": true,
+                    "product_id": 5296784867491,
+                    "properties": [],
+                    "quantity": 1,
+                    "requires_shipping": true,
+                    "sku": "93772359",
+                    "taxable": true,
+                    "title": "Subscription",
+                    "total_discount": "0.00",
+                    "total_discount_set": {
+                        "shop_money": {
+                            "amount": "0.00",
+                            "currency_code": "DKK"
+                        },
+                        "presentment_money": {
+                            "amount": "0.00",
+                            "currency_code": "DKK"
+                        }
+                    },
+                    "variant_id": 34669456064675,
+                    "variant_inventory_management": null,
+                    "variant_title": "Subscription",
+                    "vendor": "Webshop",
+                    "tax_lines": [
+                        {
+                            "price": "42.50",
+                            "price_set": {
+                                "shop_money": {
+                                    "amount": "42.50",
+                                    "currency_code": "DKK"
+                                },
+                                "presentment_money": {
+                                    "amount": "42.50",
+                                    "currency_code": "DKK"
+                                }
+                            },
+                            "rate": 0.25,
+                            "title": "DK Moms"
+                        }
+                    ],
+                    "duties": [],
+                    "discount_allocations": []
+                },
+                {
+                    "id": 11301222711479,
+                    "admin_graphql_api_id": "gid:\/\/shopify\/LineItem\/11301222711479",
+                    "fulfillable_quantity": 1,
+                    "fulfillment_service": "manual",
+                    "fulfillment_status": null,
+                    "gift_card": false,
+                    "grams": 968,
+                    "name": "Subscription",
+                    "origin_location": {
+                        "id": 2751085543607,
+                        "country_code": "DK",
+                        "province_code": "",
+                        "name": "Webshop",
+                        "address1": "Someroad 456",
+                        "address2": "",
+                        "city": "Someplace",
+                        "zip": "3210"
+                    },
+                    "price": "339.95",
+                    "price_set": {
+                        "shop_money": {
+                            "amount": "339.95",
+                            "currency_code": "DKK"
+                        },
+                        "presentment_money": {
+                            "amount": "339.95",
+                            "currency_code": "DKK"
+                        }
+                    },
+                    "product_exists": true,
+                    "product_id": 7058365546679,
+                    "properties": [],
+                    "quantity": 1,
+                    "requires_shipping": true,
+                    "sku": "93772526",
+                    "taxable": true,
+                    "title": "Subscription",
+                    "total_discount": "0.00",
+                    "total_discount_set": {
+                        "shop_money": {
+                            "amount": "0.00",
+                            "currency_code": "DKK"
+                        },
+                        "presentment_money": {
+                            "amount": "0.00",
+                            "currency_code": "DKK"
+                        }
+                    },
+                    "variant_id": 40928656916663,
+                    "variant_inventory_management": null,
+                    "variant_title": "Subscription",
+                    "vendor": "Webshop",
+                    "tax_lines": [
+                        {
+                            "price": "67.99",
+                            "price_set": {
+                                "shop_money": {
+                                    "amount": "67.99",
+                                    "currency_code": "DKK"
+                                },
+                                "presentment_money": {
+                                    "amount": "67.99",
+                                    "currency_code": "DKK"
+                                }
+                            },
+                            "rate": 0.25,
+                            "title": "DK Moms"
+                        }
+                    ],
+                    "duties": [],
+                    "discount_allocations": []
+                },
+                {
+                    "id": 11301222744247,
+                    "admin_graphql_api_id": "gid:\/\/shopify\/LineItem\/11301222744247",
+                    "fulfillable_quantity": 1,
+                    "fulfillment_service": "manual",
+                    "fulfillment_status": null,
+                    "gift_card": false,
+                    "grams": 600,
+                    "name": "Subscription",
+                    "origin_location": {
+                        "id": 2751085543607,
+                        "country_code": "DK",
+                        "province_code": "",
+                        "name": "Webshop",
+                        "address1": "Someroad 456",
+                        "address2": "",
+                        "city": "Someplace",
+                        "zip": "3210"
+                    },
+                    "price": "200.00",
+                    "price_set": {
+                        "shop_money": {
+                            "amount": "200.00",
+                            "currency_code": "DKK"
+                        },
+                        "presentment_money": {
+                            "amount": "200.00",
+                            "currency_code": "DKK"
+                        }
+                    },
+                    "product_exists": true,
+                    "product_id": 6970137477303,
+                    "properties": [],
+                    "quantity": 1,
+                    "requires_shipping": true,
+                    "sku": "93772304",
+                    "taxable": true,
+                    "title": "Subscription",
+                    "total_discount": "0.00",
+                    "total_discount_set": {
+                        "shop_money": {
+                            "amount": "0.00",
+                            "currency_code": "DKK"
+                        },
+                        "presentment_money": {
+                            "amount": "0.00",
+                            "currency_code": "DKK"
+                        }
+                    },
+                    "variant_id": 40634138788023,
+                    "variant_inventory_management": null,
+                    "variant_title": "Subscription",
+                    "vendor": "Webshop",
+                    "tax_lines": [
+                        {
+                            "price": "40.00",
+                            "price_set": {
+                                "shop_money": {
+                                    "amount": "40.00",
+                                    "currency_code": "DKK"
+                                },
+                                "presentment_money": {
+                                    "amount": "40.00",
+                                    "currency_code": "DKK"
+                                }
+                            },
+                            "rate": 0.25,
+                            "title": "DK Moms"
+                        }
+                    ],
+                    "duties": [],
+                    "discount_allocations": []
+                },
+                {
+                    "id": 11301222777015,
+                    "admin_graphql_api_id": "gid:\/\/shopify\/LineItem\/11301222777015",
+                    "fulfillable_quantity": 1,
+                    "fulfillment_service": "manual",
+                    "fulfillment_status": null,
+                    "gift_card": false,
+                    "grams": 968,
+                    "name": "Subscription",
+                    "origin_location": {
+                        "id": 2751085543607,
+                        "country_code": "DK",
+                        "province_code": "",
+                        "name": "Webshop",
+                        "address1": "Someroad 456",
+                        "address2": "",
+                        "city": "Someplace",
+                        "zip": "3210"
+                    },
+                    "price": "240.00",
+                    "price_set": {
+                        "shop_money": {
+                            "amount": "240.00",
+                            "currency_code": "DKK"
+                        },
+                        "presentment_money": {
+                            "amount": "240.00",
+                            "currency_code": "DKK"
+                        }
+                    },
+                    "product_exists": true,
+                    "product_id": 7008829243575,
+                    "properties": [],
+                    "quantity": 1,
+                    "requires_shipping": true,
+                    "sku": "93772519",
+                    "taxable": true,
+                    "title": "Fri",
+                    "total_discount": "0.00",
+                    "total_discount_set": {
+                        "shop_money": {
+                            "amount": "0.00",
+                            "currency_code": "DKK"
+                        },
+                        "presentment_money": {
+                            "amount": "0.00",
+                            "currency_code": "DKK"
+                        }
+                    },
+                    "variant_id": 40764888940727,
+                    "variant_inventory_management": null,
+                    "variant_title": "Subscription",
+                    "vendor": "Webshop",
+                    "tax_lines": [
+                        {
+                            "price": "48.00",
+                            "price_set": {
+                                "shop_money": {
+                                    "amount": "48.00",
+                                    "currency_code": "DKK"
+                                },
+                                "presentment_money": {
+                                    "amount": "48.00",
+                                    "currency_code": "DKK"
+                                }
+                            },
+                            "rate": 0.25,
+                            "title": "DK Moms"
+                        }
+                    ],
+                    "duties": [],
+                    "discount_allocations": []
+                }
+            ],
+            "refunds": [],
+            "shipping_address": {
+                "first_name": "Someone",
+                "address1": "SomeRoad 123",
+                "phone": "12 34 56 78",
+                "city": "Someplace",
+                "zip": "3210",
+                "province": null,
+                "country": "Denmark",
+                "last_name": "SomeName",
+                "address2": null,
+                "company": "",
+                "latitude": 55.66901430000001,
+                "longitude": 12.5320968,
+                "name": "Someone SomeName",
+                "country_code": "DK",
+                "province_code": null
+            },
+            "shipping_lines": [
+                {
+                    "id": 3652207706295,
+                    "carrier_identifier": "3a19ec80e37afccb9c3cec09274626d8",
+                    "code": "dao_drop_95021",
+                    "delivery_category": null,
+                    "discounted_price": "40.00",
+                    "discounted_price_set": {
+                        "shop_money": {
+                            "amount": "40.00",
+                            "currency_code": "DKK"
+                        },
+                        "presentment_money": {
+                            "amount": "40.00",
+                            "currency_code": "DKK"
+                        }
+                    },
+                    "phone": null,
+                    "price": "40.00",
+                    "price_set": {
+                        "shop_money": {
+                            "amount": "40.00",
+                            "currency_code": "DKK"
+                        },
+                        "presentment_money": {
+                            "amount": "40.00",
+                            "currency_code": "DKK"
+                        }
+                    },
+                    "requested_fulfillment_service_id": null,
+                    "source": "Shipd App",
+                    "title": "DAO Pakkeshop 1: Someplace",
+                    "tax_lines": [
+                        {
+                            "price": "8.00",
+                            "price_set": {
+                                "shop_money": {
+                                    "amount": "8.00",
+                                    "currency_code": "DKK"
+                                },
+                                "presentment_money": {
+                                    "amount": "8.00",
+                                    "currency_code": "DKK"
+                                }
+                            },
+                            "rate": 0.25,
+                            "title": "DK Moms"
+                        }
+                    ],
+                    "discount_allocations": []
+                }
+            ]
+        },
+        {
+            "id": 4290692153527,
+            "admin_graphql_api_id": "gid:\/\/shopify\/Order\/4290692153527",
+            "app_id": 580111,
+            "browser_ip": "93.160.21.227",
+            "buyer_accepts_marketing": false,
+            "cancel_reason": null,
+            "cancelled_at": null,
+            "cart_token": null,
+            "checkout_id": 24474419429559,
+            "checkout_token": "134567898798kjhkjshadkjhas",
+            "client_details": {
+                "accept_language": "da,en;q=0.9,en-GB;q=0.8,en-US;q=0.7",
+                "browser_height": 907,
+                "browser_ip": "93.160.21.227",
+                "browser_width": 1663,
+                "session_hash": null,
+                "user_agent": "Mozilla\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/96.0.4664.110 Safari\/537.36 Edg\/96.0.1054.62"
+            },
+            "closed_at": null,
+            "confirmed": true,
+            "contact_email": "mail2@example.com",
+            "created_at": "2021-12-19T13:30:48+01:00",
+            "currency": "DKK",
+            "current_subtotal_price": "240.00",
+            "current_subtotal_price_set": {
+                "shop_money": {
+                    "amount": "240.00",
+                    "currency_code": "DKK"
+                },
+                "presentment_money": {
+                    "amount": "240.00",
+                    "currency_code": "DKK"
+                }
+            },
+            "current_total_discounts": "0.00",
+            "current_total_discounts_set": {
+                "shop_money": {
+                    "amount": "0.00",
+                    "currency_code": "DKK"
+                },
+                "presentment_money": {
+                    "amount": "0.00",
+                    "currency_code": "DKK"
+                }
+            },
+            "current_total_duties_set": null,
+            "current_total_price": "280.00",
+            "current_total_price_set": {
+                "shop_money": {
+                    "amount": "280.00",
+                    "currency_code": "DKK"
+                },
+                "presentment_money": {
+                    "amount": "280.00",
+                    "currency_code": "DKK"
+                }
+            },
+            "current_total_tax": "56.00",
+            "current_total_tax_set": {
+                "shop_money": {
+                    "amount": "56.00",
+                    "currency_code": "DKK"
+                },
+                "presentment_money": {
+                    "amount": "56.00",
+                    "currency_code": "DKK"
+                }
+            },
+            "customer_locale": "da",
+            "device_id": null,
+            "discount_codes": [],
+            "email": "mail2@example.com",
+            "financial_status": "authorized",
+            "fulfillment_status": null,
+            "gateway": "quickpay",
+            "landing_site": "\/collections\/boger?hdr_mnu",
+            "landing_site_ref": null,
+            "location_id": null,
+            "name": "#40937",
+            "note": null,
+            "note_attributes": [],
+            "number": 39937,
+            "order_number": 40937,
+            "order_status_url": "https:\/\/www.webshop.dk\/5796573\/orders\/12733fabe8f01ff29721e4f33e90bf32\/authenticate?key=f15409444c708c33cd1b74adf64cc8f2",
+            "original_total_duties_set": null,
+            "payment_gateway_names": [
+                "quickpay"
+            ],
+            "phone": null,
+            "presentment_currency": "DKK",
+            "processed_at": "2021-12-19T13:30:48+01:00",
+            "processing_method": "offsite",
+            "reference": null,
+            "referring_site": "https:\/\/www.webshop.dk\/podcast?hdr",
+            "source_identifier": null,
+            "source_name": "web",
+            "source_url": null,
+            "subtotal_price": "240.00",
+            "subtotal_price_set": {
+                "shop_money": {
+                    "amount": "240.00",
+                    "currency_code": "DKK"
+                },
+                "presentment_money": {
+                    "amount": "240.00",
+                    "currency_code": "DKK"
+                }
+            },
+            "tags": "",
+            "tax_lines": [
+                {
+                    "price": "56.00",
+                    "rate": 0.25,
+                    "title": "DK Moms",
+                    "price_set": {
+                        "shop_money": {
+                            "amount": "56.00",
+                            "currency_code": "DKK"
+                        },
+                        "presentment_money": {
+                            "amount": "56.00",
+                            "currency_code": "DKK"
+                        }
+                    }
+                }
+            ],
+            "taxes_included": true,
+            "test": false,
+            "token": "12733fabe8f01ff29721e4f33e90bf32",
+            "total_discounts": "0.00",
+            "total_discounts_set": {
+                "shop_money": {
+                    "amount": "0.00",
+                    "currency_code": "DKK"
+                },
+                "presentment_money": {
+                    "amount": "0.00",
+                    "currency_code": "DKK"
+                }
+            },
+            "total_line_items_price": "240.00",
+            "total_line_items_price_set": {
+                "shop_money": {
+                    "amount": "240.00",
+                    "currency_code": "DKK"
+                },
+                "presentment_money": {
+                    "amount": "240.00",
+                    "currency_code": "DKK"
+                }
+            },
+            "total_outstanding": "0.00",
+            "total_price": "280.00",
+            "total_price_set": {
+                "shop_money": {
+                    "amount": "280.00",
+                    "currency_code": "DKK"
+                },
+                "presentment_money": {
+                    "amount": "280.00",
+                    "currency_code": "DKK"
+                }
+            },
+            "total_price_usd": "42.31",
+            "total_shipping_price_set": {
+                "shop_money": {
+                    "amount": "40.00",
+                    "currency_code": "DKK"
+                },
+                "presentment_money": {
+                    "amount": "40.00",
+                    "currency_code": "DKK"
+                }
+            },
+            "total_tax": "56.00",
+            "total_tax_set": {
+                "shop_money": {
+                    "amount": "56.00",
+                    "currency_code": "DKK"
+                },
+                "presentment_money": {
+                    "amount": "56.00",
+                    "currency_code": "DKK"
+                }
+            },
+            "total_tip_received": "0.00",
+            "total_weight": 968,
+            "updated_at": "2021-12-19T13:30:51+01:00",
+            "user_id": null,
+            "billing_address": {
+                "first_name": "Someone",
+                "address1": "Someroad 321",
+                "phone": "+45 98 76 54 32",
+                "city": "Someplace  ",
+                "zip": "1234",
+                "province": null,
+                "country": "Denmark",
+                "last_name": "SomeName",
+                "address2": null,
+                "company": "",
+                "latitude": 55.6771226,
+                "longitude": 12.5996314,
+                "name": "Someone SomeName",
+                "country_code": "DK",
+                "province_code": null
+            },
+            "customer": {
+                "id": 5766998327479,
+                "email": "mail2@example.com",
+                "accepts_marketing": false,
+                "created_at": "2021-12-19T13:16:55+01:00",
+                "updated_at": "2021-12-19T13:30:49+01:00",
+                "first_name": "Someone",
+                "last_name": "SomeName",
+                "orders_count": 2,
+                "state": "disabled",
+                "total_spent": "659.95",
+                "last_order_id": 4290692153527,
+                "note": null,
+                "verified_email": true,
+                "multipass_identifier": null,
+                "tax_exempt": false,
+                "phone": null,
+                "tags": "",
+                "last_order_name": "#40937",
+                "currency": "DKK",
+                "accepts_marketing_updated_at": "2021-12-19T13:16:55+01:00",
+                "marketing_opt_in_level": null,
+                "tax_exemptions": [],
+                "admin_graphql_api_id": "gid:\/\/shopify\/Customer\/5766998327479",
+                "default_address": {
+                    "id": 6952140210359,
+                    "customer_id": 5766998327479,
+                    "first_name": "Someone",
+                    "last_name": "SomeName",
+                    "company": "",
+                    "address1": "Someroad 321",
+                    "address2": null,
+                    "city": "Someplace  ",
+                    "province": null,
+                    "country": "Denmark",
+                    "zip": "1234",
+                    "phone": "+45 98 76 54 32",
+                    "name": "Someone SomeName",
+                    "province_code": null,
+                    "country_code": "DK",
+                    "country_name": "Denmark",
+                    "default": true
+                }
+            },
+            "discount_applications": [],
+            "fulfillments": [],
+            "line_items": [
+                {
+                    "id": 11301206917303,
+                    "admin_graphql_api_id": "gid:\/\/shopify\/LineItem\/11301206917303",
+                    "fulfillable_quantity": 1,
+                    "fulfillment_service": "manual",
+                    "fulfillment_status": null,
+                    "gift_card": false,
+                    "grams": 968,
+                    "name": "Subscription",
+                    "origin_location": {
+                        "id": 2751085543607,
+                        "country_code": "DK",
+                        "province_code": "",
+                        "name": "Webshop",
+                        "address1": "Someroad 456",
+                        "address2": "",
+                        "city": "Someplace  ",
+                        "zip": "1234"
+                    },
+                    "price": "240.00",
+                    "price_set": {
+                        "shop_money": {
+                            "amount": "240.00",
+                            "currency_code": "DKK"
+                        },
+                        "presentment_money": {
+                            "amount": "240.00",
+                            "currency_code": "DKK"
+                        }
+                    },
+                    "product_exists": true,
+                    "product_id": 7008829243575,
+                    "properties": [],
+                    "quantity": 1,
+                    "requires_shipping": true,
+                    "sku": "93772519",
+                    "taxable": true,
+                    "title": "Fri",
+                    "total_discount": "0.00",
+                    "total_discount_set": {
+                        "shop_money": {
+                            "amount": "0.00",
+                            "currency_code": "DKK"
+                        },
+                        "presentment_money": {
+                            "amount": "0.00",
+                            "currency_code": "DKK"
+                        }
+                    },
+                    "variant_id": 40764888940727,
+                    "variant_inventory_management": null,
+                    "variant_title": "Abonnement \/ Bog",
+                    "vendor": "Webshop",
+                    "tax_lines": [
+                        {
+                            "price": "48.00",
+                            "price_set": {
+                                "shop_money": {
+                                    "amount": "48.00",
+                                    "currency_code": "DKK"
+                                },
+                                "presentment_money": {
+                                    "amount": "48.00",
+                                    "currency_code": "DKK"
+                                }
+                            },
+                            "rate": 0.25,
+                            "title": "DK Moms"
+                        }
+                    ],
+                    "duties": [],
+                    "discount_allocations": []
+                }
+            ],
+            "refunds": [],
+            "shipping_address": {
+                "first_name": "Someone",
+                "address1": "Someroad 321",
+                "phone": "+45 98 76 54 32",
+                "city": "Someplace  ",
+                "zip": "1234",
+                "province": null,
+                "country": "Denmark",
+                "last_name": "SomeName",
+                "address2": null,
+                "company": "",
+                "latitude": 55.6771226,
+                "longitude": 12.5996314,
+                "name": "Someone SomeName",
+                "country_code": "DK",
+                "province_code": null
+            },
+            "shipping_lines": [
+                {
+                    "id": 3652201250999,
+                    "carrier_identifier": "3a19ec80e37afccb9c3cec09274626d8",
+                    "code": "dao_drop_7100601",
+                    "delivery_category": null,
+                    "discounted_price": "40.00",
+                    "discounted_price_set": {
+                        "shop_money": {
+                            "amount": "40.00",
+                            "currency_code": "DKK"
+                        },
+                        "presentment_money": {
+                            "amount": "40.00",
+                            "currency_code": "DKK"
+                        }
+                    },
+                    "phone": null,
+                    "price": "40.00",
+                    "price_set": {
+                        "shop_money": {
+                            "amount": "40.00",
+                            "currency_code": "DKK"
+                        },
+                        "presentment_money": {
+                            "amount": "40.00",
+                            "currency_code": "DKK"
+                        }
+                    },
+                    "requested_fulfillment_service_id": null,
+                    "source": "Shipd App",
+                    "title": "DAO Pakkeshop 1: Someplace Kiosken",
+                    "tax_lines": [
+                        {
+                            "price": "8.00",
+                            "price_set": {
+                                "shop_money": {
+                                    "amount": "8.00",
+                                    "currency_code": "DKK"
+                                },
+                                "presentment_money": {
+                                    "amount": "8.00",
+                                    "currency_code": "DKK"
+                                }
+                            },
+                            "rate": 0.25,
+                            "title": "DK Moms"
+                        }
+                    ],
+                    "discount_allocations": []
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,54 @@
+# AL Language Compiled Output
+.alpackages/
+*.app
+
+# Local Build Output
+.output/
+rad.json
+
+# AL Language Extensions
+.alcache/
+.snapshots/
+
+# Visual Studio Code
+.vscode/
+.vs/
+
+# AL Language Development
+*.g.xlf
+translations/
+
+# Launch Configuration
+launch.json
+
+# Database Files
+*.flf
+*.etx
+
+# Symbols
+.netpackages/
+symbols/
+
+# User-specific files
+*.user
+*.suo
+
+# Build results
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Bb]in/
+[Oo]bj/
+
+# Test results
+TestResults/
+*.trx
+
+# OS Files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log

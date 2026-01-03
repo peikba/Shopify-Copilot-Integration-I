@@ -1,0 +1,539 @@
+{
+    "order": {
+        "id": 4286520295607,
+        "admin_graphql_api_id": "gid:\/\/shopify\/Order\/4286520295607",
+        "app_id": 580111,
+        "browser_ip": "109.58.238.87",
+        "buyer_accepts_marketing": false,
+        "cancel_reason": null,
+        "cancelled_at": null,
+        "cart_token": null,
+        "checkout_id": 24431262171319,
+        "checkout_token": "24204007a9d0eb8b971053f522cf05e6",
+        "client_details": {
+            "accept_language": "da,en-US;q=0.7,en;q=0.3",
+            "browser_height": 684,
+            "browser_ip": "109.58.238.87",
+            "browser_width": 1425,
+            "session_hash": null,
+            "user_agent": "Mozilla\/5.0 (Macintosh; Intel Mac OS X 10.15; rv:95.0) Gecko\/20100101 Firefox\/95.0"
+        },
+        "closed_at": "2021-12-16T11:33:10+01:00",
+        "confirmed": true,
+        "contact_email": "name@mail.dk",
+        "created_at": "2021-12-16T11:33:01+01:00",
+        "currency": "DKK",
+        "current_subtotal_price": "0.00",
+        "current_subtotal_price_set": {
+            "shop_money": {
+                "amount": "0.00",
+                "currency_code": "DKK"
+            },
+            "presentment_money": {
+                "amount": "0.00",
+                "currency_code": "DKK"
+            }
+        },
+        "current_total_discounts": "0.00",
+        "current_total_discounts_set": {
+            "shop_money": {
+                "amount": "0.00",
+                "currency_code": "DKK"
+            },
+            "presentment_money": {
+                "amount": "0.00",
+                "currency_code": "DKK"
+            }
+        },
+        "current_total_duties_set": null,
+        "current_total_price": "0.00",
+        "current_total_price_set": {
+            "shop_money": {
+                "amount": "0.00",
+                "currency_code": "DKK"
+            },
+            "presentment_money": {
+                "amount": "0.00",
+                "currency_code": "DKK"
+            }
+        },
+        "current_total_tax": "0.00",
+        "current_total_tax_set": {
+            "shop_money": {
+                "amount": "0.00",
+                "currency_code": "DKK"
+            },
+            "presentment_money": {
+                "amount": "0.00",
+                "currency_code": "DKK"
+            }
+        },
+        "customer_locale": "da",
+        "device_id": null,
+        "discount_codes": [],
+        "email": "name@mail.dk",
+        "financial_status": "refunded",
+        "fulfillment_status": "fulfilled",
+        "gateway": "quickpay",
+        "landing_site": "\/",
+        "landing_site_ref": null,
+        "location_id": null,
+        "name": "#40776",
+        "note": null,
+        "note_attributes": [],
+        "number": 39776,
+        "order_number": 40776,
+        "order_status_url": "https:\/\/www.webshop.dk\/5796573\/orders\/42103a07ca5360322e934ab072baeaaf\/authenticate?key=4055cd8799e309e3957605ffc3fc382a",
+        "original_total_duties_set": null,
+        "payment_gateway_names": [
+            "quickpay"
+        ],
+        "phone": null,
+        "presentment_currency": "DKK",
+        "processed_at": "2021-12-16T11:33:01+01:00",
+        "processing_method": "offsite",
+        "reference": null,
+        "referring_site": "",
+        "source_identifier": null,
+        "source_name": "web",
+        "source_url": null,
+        "subtotal_price": "200.00",
+        "subtotal_price_set": {
+            "shop_money": {
+                "amount": "200.00",
+                "currency_code": "DKK"
+            },
+            "presentment_money": {
+                "amount": "200.00",
+                "currency_code": "DKK"
+            }
+        },
+        "tags": "",
+        "tax_lines": [],
+        "taxes_included": true,
+        "test": false,
+        "token": "42103a07ca5360322e934ab072baeaaf",
+        "total_discounts": "0.00",
+        "total_discounts_set": {
+            "shop_money": {
+                "amount": "0.00",
+                "currency_code": "DKK"
+            },
+            "presentment_money": {
+                "amount": "0.00",
+                "currency_code": "DKK"
+            }
+        },
+        "total_line_items_price": "200.00",
+        "total_line_items_price_set": {
+            "shop_money": {
+                "amount": "200.00",
+                "currency_code": "DKK"
+            },
+            "presentment_money": {
+                "amount": "200.00",
+                "currency_code": "DKK"
+            }
+        },
+        "total_outstanding": "0.00",
+        "total_price": "200.00",
+        "total_price_set": {
+            "shop_money": {
+                "amount": "200.00",
+                "currency_code": "DKK"
+            },
+            "presentment_money": {
+                "amount": "200.00",
+                "currency_code": "DKK"
+            }
+        },
+        "total_price_usd": "30.28",
+        "total_shipping_price_set": {
+            "shop_money": {
+                "amount": "0.00",
+                "currency_code": "DKK"
+            },
+            "presentment_money": {
+                "amount": "0.00",
+                "currency_code": "DKK"
+            }
+        },
+        "total_tax": "0.00",
+        "total_tax_set": {
+            "shop_money": {
+                "amount": "0.00",
+                "currency_code": "DKK"
+            },
+            "presentment_money": {
+                "amount": "0.00",
+                "currency_code": "DKK"
+            }
+        },
+        "total_tip_received": "0.00",
+        "total_weight": 0,
+        "updated_at": "2021-12-18T11:31:54+01:00",
+        "user_id": null,
+        "billing_address": {
+            "first_name": "Name",
+            "address1": "Someroad 123",
+            "phone": "12 34 56 78",
+            "city": "Someplace",
+            "zip": "3210",
+            "province": null,
+            "country": "Denmark",
+            "last_name": "Last",
+            "address2": null,
+            "company": "",
+            "latitude": 55.682509,
+            "longitude": 12.5877086,
+            "name": "Name Last",
+            "country_code": "DK",
+            "province_code": null
+        },
+        "customer": {
+            "id": 174754103327,
+            "email": "name@mail.dk",
+            "accepts_marketing": false,
+            "created_at": "2017-10-23T15:00:26+02:00",
+            "updated_at": "2021-12-18T11:31:57+01:00",
+            "first_name": "Name",
+            "last_name": "Last",
+            "orders_count": 8,
+            "state": "disabled",
+            "total_spent": "0.00",
+            "last_order_id": 4286520295607,
+            "note": null,
+            "verified_email": true,
+            "multipass_identifier": null,
+            "tax_exempt": false,
+            "phone": null,
+            "tags": "",
+            "last_order_name": "#40776",
+            "currency": "DKK",
+            "accepts_marketing_updated_at": "2019-01-03T08:33:01+01:00",
+            "marketing_opt_in_level": null,
+            "tax_exemptions": [],
+            "admin_graphql_api_id": "gid:\/\/shopify\/Customer\/174754103327",
+            "default_address": {
+                "id": 6441651142839,
+                "customer_id": 174754103327,
+                "first_name": "Name",
+                "last_name": "Last",
+                "company": "",
+                "address1": "Someroad 123",
+                "address2": null,
+                "city": "Someplace",
+                "province": null,
+                "country": "Denmark",
+                "zip": "3210",
+                "phone": "12 34 56 78",
+                "name": "Name Last",
+                "province_code": null,
+                "country_code": "DK",
+                "country_name": "Denmark",
+                "default": true
+            }
+        },
+        "discount_applications": [],
+        "fulfillments": [
+            {
+                "id": 3826015469751,
+                "admin_graphql_api_id": "gid:\/\/shopify\/Fulfillment\/3826015469751",
+                "created_at": "2021-12-16T11:33:07+01:00",
+                "location_id": 14466318,
+                "name": "#40776.1",
+                "order_id": 4286520295607,
+                "receipt": {
+                    "gift_cards": [
+                        {
+                            "id": 488848523447,
+                            "line_item_id": 11291870527671,
+                            "masked_code": "•••• •••• •••• 1234"
+                        },
+                        {
+                            "id": 488848556215,
+                            "line_item_id": 11291870527671,
+                            "masked_code": "•••• •••• •••• 4567"
+                        }
+                    ]
+                },
+                "service": "gift_card",
+                "shipment_status": null,
+                "status": "success",
+                "tracking_company": null,
+                "tracking_number": null,
+                "tracking_numbers": [],
+                "tracking_url": null,
+                "tracking_urls": [],
+                "updated_at": "2021-12-16T11:33:08+01:00",
+                "line_items": [
+                    {
+                        "id": 11291870527671,
+                        "admin_graphql_api_id": "gid:\/\/shopify\/LineItem\/11291870527671",
+                        "fulfillable_quantity": 0,
+                        "fulfillment_service": "gift_card",
+                        "fulfillment_status": "fulfilled",
+                        "gift_card": true,
+                        "grams": 0,
+                        "name": "Gavekort til Webshop - DKK 100",
+                        "origin_location": {
+                            "id": 2751085543607,
+                            "country_code": "DK",
+                            "province_code": "",
+                            "name": "Webshop",
+                            "address1": "Someroad 456",
+                            "address2": "",
+                            "city": "Someplace",
+                            "zip": "3210"
+                        },
+                        "price": "100.00",
+                        "price_set": {
+                            "shop_money": {
+                                "amount": "100.00",
+                                "currency_code": "DKK"
+                            },
+                            "presentment_money": {
+                                "amount": "100.00",
+                                "currency_code": "DKK"
+                            }
+                        },
+                        "product_exists": true,
+                        "product_id": 7074245345463,
+                        "properties": [],
+                        "quantity": 2,
+                        "requires_shipping": false,
+                        "sku": "00000511",
+                        "taxable": false,
+                        "title": "Gavekort til Webshop",
+                        "total_discount": "0.00",
+                        "total_discount_set": {
+                            "shop_money": {
+                                "amount": "0.00",
+                                "currency_code": "DKK"
+                            },
+                            "presentment_money": {
+                                "amount": "0.00",
+                                "currency_code": "DKK"
+                            }
+                        },
+                        "variant_id": 40991864193207,
+                        "variant_inventory_management": null,
+                        "variant_title": "DKK 100",
+                        "vendor": "Webshop",
+                        "tax_lines": [],
+                        "duties": [],
+                        "discount_allocations": []
+                    }
+                ]
+            }
+        ],
+        "line_items": [
+            {
+                "id": 11291870527671,
+                "admin_graphql_api_id": "gid:\/\/shopify\/LineItem\/11291870527671",
+                "fulfillable_quantity": 0,
+                "fulfillment_service": "gift_card",
+                "fulfillment_status": "fulfilled",
+                "gift_card": true,
+                "grams": 0,
+                "name": "Gavekort til Webshop - DKK 100",
+                "origin_location": {
+                    "id": 2751085543607,
+                    "country_code": "DK",
+                    "province_code": "",
+                    "name": "Webshop",
+                    "address1": "Someroad 456",
+                    "address2": "",
+                    "city": "Someplace",
+                    "zip": "3210"
+                },
+                "price": "100.00",
+                "price_set": {
+                    "shop_money": {
+                        "amount": "100.00",
+                        "currency_code": "DKK"
+                    },
+                    "presentment_money": {
+                        "amount": "100.00",
+                        "currency_code": "DKK"
+                    }
+                },
+                "product_exists": true,
+                "product_id": 7074245345463,
+                "properties": [],
+                "quantity": 2,
+                "requires_shipping": false,
+                "sku": "00000511",
+                "taxable": false,
+                "title": "Gavekort til Webshop",
+                "total_discount": "0.00",
+                "total_discount_set": {
+                    "shop_money": {
+                        "amount": "0.00",
+                        "currency_code": "DKK"
+                    },
+                    "presentment_money": {
+                        "amount": "0.00",
+                        "currency_code": "DKK"
+                    }
+                },
+                "variant_id": 40991864193207,
+                "variant_inventory_management": null,
+                "variant_title": "DKK 100",
+                "vendor": "Webshop",
+                "tax_lines": [],
+                "duties": [],
+                "discount_allocations": []
+            }
+        ],
+        "refunds": [
+            {
+                "id": 822075588791,
+                "admin_graphql_api_id": "gid:\/\/shopify\/Refund\/822075588791",
+                "created_at": "2021-12-18T11:31:54+01:00",
+                "note": "Testkøb",
+                "order_id": 4286520295607,
+                "processed_at": "2021-12-18T11:31:54+01:00",
+                "restock": false,
+                "total_duties_set": {
+                    "shop_money": {
+                        "amount": "0.00",
+                        "currency_code": "DKK"
+                    },
+                    "presentment_money": {
+                        "amount": "0.00",
+                        "currency_code": "DKK"
+                    }
+                },
+                "user_id": 1430454296,
+                "order_adjustments": [],
+                "transactions": [
+                    {
+                        "id": 5302132441271,
+                        "admin_graphql_api_id": "gid:\/\/shopify\/OrderTransaction\/5302132441271",
+                        "amount": "200.00",
+                        "authorization": "987987987987987",
+                        "created_at": "2021-12-18T11:31:51+01:00",
+                        "currency": "DKK",
+                        "device_id": null,
+                        "error_code": null,
+                        "gateway": "quickpay",
+                        "kind": "refund",
+                        "location_id": null,
+                        "message": "QuickPay - dankort - dnk - mobilepay_online - nets",
+                        "order_id": 4286520295607,
+                        "parent_id": 5298393284791,
+                        "processed_at": "2021-12-18T11:31:51+01:00",
+                        "receipt": {
+                            "x_account_id": 96895,
+                            "x_amount": 200.0,
+                            "x_reference": 5302132441271,
+                            "x_test": "false",
+                            "x_currency": "DKK",
+                            "x_gateway_reference": "284875315_327fd408",
+                            "x_timestamp": "2021-12-16T10:32:23Z",
+                            "x_result": "completed",
+                            "x_transaction_type": "refund",
+                            "x_message": "QuickPay - dankort - dnk - mobilepay_online - nets",
+                            "x_signature": "654654654654654654654654654654654654654654"
+                        },
+                        "source_name": "1830279",
+                        "status": "success",
+                        "test": false,
+                        "user_id": 1430454296
+                    }
+                ],
+                "refund_line_items": [
+                    {
+                        "id": 317791371447,
+                        "line_item_id": 11291870527671,
+                        "location_id": null,
+                        "quantity": 2,
+                        "restock_type": "no_restock",
+                        "subtotal": 200.0,
+                        "subtotal_set": {
+                            "shop_money": {
+                                "amount": "200.00",
+                                "currency_code": "DKK"
+                            },
+                            "presentment_money": {
+                                "amount": "200.00",
+                                "currency_code": "DKK"
+                            }
+                        },
+                        "total_tax": 0.0,
+                        "total_tax_set": {
+                            "shop_money": {
+                                "amount": "0.00",
+                                "currency_code": "DKK"
+                            },
+                            "presentment_money": {
+                                "amount": "0.00",
+                                "currency_code": "DKK"
+                            }
+                        },
+                        "line_item": {
+                            "id": 11291870527671,
+                            "admin_graphql_api_id": "gid:\/\/shopify\/LineItem\/11291870527671",
+                            "fulfillable_quantity": 0,
+                            "fulfillment_service": "gift_card",
+                            "fulfillment_status": "fulfilled",
+                            "gift_card": true,
+                            "grams": 0,
+                            "name": "Gavekort til Webshop - DKK 100",
+                            "origin_location": {
+                                "id": 2751085543607,
+                                "country_code": "DK",
+                                "province_code": "",
+                                "name": "Webshop",
+                                "address1": "Someroad 456",
+                                "address2": "",
+                                "city": "Someplace",
+                                "zip": "3210"
+                            },
+                            "price": "100.00",
+                            "price_set": {
+                                "shop_money": {
+                                    "amount": "100.00",
+                                    "currency_code": "DKK"
+                                },
+                                "presentment_money": {
+                                    "amount": "100.00",
+                                    "currency_code": "DKK"
+                                }
+                            },
+                            "product_exists": true,
+                            "product_id": 7074245345463,
+                            "properties": [],
+                            "quantity": 2,
+                            "requires_shipping": false,
+                            "sku": "00000511",
+                            "taxable": false,
+                            "title": "Gavekort til Webshop",
+                            "total_discount": "0.00",
+                            "total_discount_set": {
+                                "shop_money": {
+                                    "amount": "0.00",
+                                    "currency_code": "DKK"
+                                },
+                                "presentment_money": {
+                                    "amount": "0.00",
+                                    "currency_code": "DKK"
+                                }
+                            },
+                            "variant_id": 40991864193207,
+                            "variant_inventory_management": null,
+                            "variant_title": "DKK 100",
+                            "vendor": "Webshop",
+                            "tax_lines": [],
+                            "duties": [],
+                            "discount_allocations": []
+                        }
+                    }
+                ],
+                "duties": []
+            }
+        ],
+        "shipping_lines": []
+    }
+}
